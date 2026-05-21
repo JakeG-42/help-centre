@@ -1,0 +1,42 @@
+{
+  "name": "andersen-help-centre",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "payload": "payload",
+    "payload:importmap": "payload generate:importmap",
+    "payload:migrate": "payload migrate",
+    "payload:migrate:status": "payload migrate:status",
+    "payload:types": "payload generate:types",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "overrides": {
+    "dompurify": "^3.4.5",
+    "esbuild": "0.25.12",
+    "postcss": "^8.5.15",
+    "uuid": "^11.1.1"
+  },
+  "dependencies": {
+    "@payloadcms/db-postgres": "^3.84.1",
+    "@payloadcms/next": "^3.84.1",
+    "@puckeditor/core": "^0.21.2",
+    "lucide-react": "^1.11.0",
+    "next": "16.2.6",
+    "payload": "^3.84.1",
+    "pg": "^8.21.0",
+    "react": "19.2.3",
+    "react-dom": "19.2.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "eslint": "^9.39.0",
+    "eslint-config-next": "16.2.6",
+    "typescript": "^5.9.3"
+  }
+}
